@@ -115,6 +115,7 @@ section.alt{background:var(--band)}
 dl{margin:0 0 18px;display:grid;gap:14px}
 dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 dd{margin:0}
+.built{margin:4px 0 0;padding-left:18px;display:grid;gap:6px}
 .fine{font-size:13px;color:var(--muted);margin-top:20px}
 
 /* education */
@@ -245,7 +246,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-size:14px;color:
 
 <section id="projects">
   <div class="gutter">
-    <div class="sec-head"><p class="eyebrow">Projects</p><h2>Selected work</h2><p>Two enterprise Model-Driven apps, built for clients. Client details and data are confidential.</p></div>
+    <div class="sec-head"><p class="eyebrow">Projects</p><h2>Selected work</h2><p>Two enterprise Model-Driven apps built for clients and integrated with SharePoint. Client details and data are confidential.</p></div>
     <div class="flow" role="img" aria-label="How my Model-Driven solutions work: a user edits a record in a Model-Driven form, JavaScript handles UI logic in the browser, a Dataverse plug-in runs business logic on the server">
       <div class="step"><small>1. Model-Driven form</small><span>User opens and edits a record</span></div>
       <div class="step"><small>2. JavaScript</small><span>UI logic runs in the browser</span></div>
@@ -255,20 +256,32 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-size:14px;color:
       <article class="project">
         <header><h3>ASTAR</h3><span class="tag">Model-Driven App</span></header>
         <dl>
-          <div><dt>Overview</dt><dd>Enterprise business application built as a Model-Driven App on Dataverse.</dd></div>
-          <div><dt>My role</dt><dd>Developer for the client-side UI logic and the server-side business logic.</dd></div>
-          <div><dt>What I built</dt><dd>JavaScript for form and UI behaviour, and Dataverse plug-ins for business logic.</dd></div>
+          <div><dt>Overview</dt><dd>An enterprise business application built as a Model-Driven App on Dataverse and integrated with SharePoint.</dd></div>
+          <div><dt>My role</dt><dd>Developer for the app&rsquo;s user interface, server-side logic, SharePoint customisation and data upload.</dd></div>
+          <div><dt>What I built</dt>
+            <dd><ul class="built">
+              <li>JavaScript and PCF controls to customise the app&rsquo;s user interface.</li>
+              <li>Dataverse plug-ins to implement server-side business logic.</li>
+              <li>SPFx web parts to customise SharePoint data, integrated with the Model-Driven App.</li>
+              <li>C# CSOM code to upload data from the database into Dataverse.</li>
+            </ul></dd></div>
         </dl>
-        <ul class="chips"><li>Model-Driven App</li><li>JavaScript</li><li>Dataverse</li><li>Plug-ins</li></ul>
+        <ul class="chips"><li>Model-Driven App</li><li>JavaScript</li><li>PCF</li><li>SPFx</li><li>C# CSOM</li><li>Dataverse</li><li>Plug-ins</li></ul>
       </article>
       <article class="project">
         <header><h3>SEC</h3><span class="tag">Model-Driven App</span></header>
         <dl>
-          <div><dt>Overview</dt><dd>Enterprise business application built as a Model-Driven App on Dataverse.</dd></div>
-          <div><dt>My role</dt><dd>Developer for the client-side UI logic and the server-side business logic.</dd></div>
-          <div><dt>What I built</dt><dd>JavaScript for UI customisation, and Dataverse plug-ins for business logic.</dd></div>
+          <div><dt>Overview</dt><dd>An enterprise business application built as a Model-Driven App on Dataverse and integrated with SharePoint.</dd></div>
+          <div><dt>My role</dt><dd>Developer for the app&rsquo;s user interface, server-side logic, SharePoint customisation and data upload.</dd></div>
+          <div><dt>What I built</dt>
+            <dd><ul class="built">
+              <li>JavaScript and PCF controls to customise the app&rsquo;s user interface.</li>
+              <li>Dataverse plug-ins to implement server-side business logic.</li>
+              <li>SPFx web parts to customise SharePoint data, integrated with the Model-Driven App.</li>
+              <li>C# CSOM code to upload data from the database into Dataverse.</li>
+            </ul></dd></div>
         </dl>
-        <ul class="chips"><li>Model-Driven App</li><li>JavaScript</li><li>Dataverse</li><li>Plug-ins</li></ul>
+        <ul class="chips"><li>Model-Driven App</li><li>JavaScript</li><li>PCF</li><li>SPFx</li><li>C# CSOM</li><li>Dataverse</li><li>Plug-ins</li></ul>
       </article>
     </div>
   </div>
